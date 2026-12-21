@@ -23,6 +23,11 @@
          referenced above; a PackageReference to it is redundant (NU1510 on the .NET 10 SDK). -->
     <!-- Npgsql + StackExchange.Redis used directly here for health-check probes. -->
     <PackageReference Include="Npgsql" />
+    <PackageReference Include="OpenTelemetry" />
+    <PackageReference Include="OpenTelemetry.Exporter.Console" />
+    <PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" />
+    <PackageReference Include="OpenTelemetry.Extensions.Hosting" />
+    <PackageReference Include="OpenTelemetry.Instrumentation.Runtime" />
     <PackageReference Include="StackExchange.Redis" />
   </ItemGroup>
 
